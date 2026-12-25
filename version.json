@@ -1,1 +1,1 @@
-{"code": 14, "name": "2.0.1", "notes": "Fixed: Nudge no longer repeats a reminder after reading your list. Say no, stop or shut up, and it closes without another word.", "apk": "Nudge-2.0.1.apk", "sha256": "7d468fd61e989193db5d5c4d7cf64ac37ed730bac0415f0997f1507a2d0ef7bb"}
+{"code": 15, "name": "2.1", "notes": "Feet, inches and fractions of an inch in math, by voice and with their own keys. The mic sound now only plays when Nudge asks you something, not between sentences.", "apk": "Nudge-2.1.apk", "sha256": "3820500d9d271df8976d1778bb528e1c5fca41b069d92a6f46b33865849bbbcc"}
