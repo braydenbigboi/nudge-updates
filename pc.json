@@ -1,1 +1,1 @@
-{"version": "1.3.0", "file": "Nudge-PC-1.3.0.asar", "sha256": "01a5486a743768df2ddd465b5a9bcf6cba1a927a42e0b4eb89396faaeb951e7e", "notes": "Accounts: with an email and password this PC and your phone can share the same friends and groups. See Settings, Account."}
+{"version": "1.3.1", "file": "Nudge-PC-1.3.1.asar", "sha256": "567c5c500fbb3df374761b857f100c07116780e00b3f18fa3c3303402ed8dad6", "notes": "A fix for accounts: when a friend changed something in the same moment as you, it could show up hours late. Now it comes right away."}
