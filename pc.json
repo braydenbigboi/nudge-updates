@@ -1,6 +1,6 @@
 {
- "version": "1.1.0",
- "file": "Nudge-PC-1.1.0.asar",
- "sha256": "189cf0bd406a82169d3546627397621585b88c835e32ed7fd547ddbc473b7e86",
- "notes": "Friends and Groups, just like on your phone. Add your phone as a friend and share reminders between the two."
+ "version": "1.2.0",
+ "file": "Nudge-PC-1.2.0.asar",
+ "sha256": "d4519c9210246f7bcd0e502e5d03b299681ca2f111e36a26af53ab7297bdafb0",
+ "notes": "Your shortcut now turns on only the mic, with a red TALK sign in a corner, so your game stays in front. Set both under Settings, Talk from anywhere. You can link your phone to get its notifications here, and every group has a number."
 }
