@@ -7,4 +7,4 @@ This page holds the newest version of Nudge, a voice reminder app for Android an
 - `Nudge.apk`: the newest version
 - `Nudge-1.4.apk` and so on: each version under its own name, for the updater
 - `version.json`: the newest version number and a checksum
-- `pc.json` and `Nudge-PC-1.7.0.asar`: updates for the PC app, which it fetches by itself
+- `pc.json` and `Nudge-PC-1.8.0.asar`: updates for the PC app, which it fetches by itself
