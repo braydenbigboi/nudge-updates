@@ -1,0 +1,2 @@
+Jersey 10 (c) The Soft Type Project Authors. Chivo Mono (c) The Chivo Project Authors.
+Both are used under the SIL Open Font License 1.1: https://openfontlicense.org
